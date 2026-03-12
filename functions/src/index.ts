@@ -1,0 +1,1 @@
+export { analyzeFood } from "./analyzeFood";

@@ -31,10 +31,15 @@ yarn-error.*
 *.pem
 
 # local env files
-.env*.local
+.env
+.env.*
 
 # typescript
 *.tsbuildinfo
+
+# Firebase credentials
+google-services.json
+GoogleService-Info.plist
 
 # generated native folders
 /ios
